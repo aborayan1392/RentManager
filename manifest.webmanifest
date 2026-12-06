@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "إدارة إيجاراتي",
+  "short_name": "إيجاراتي",
+  "description": "إدارة العقارات والمستأجرين والعقود والدفعات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f5f3",
+  "theme_color": "#104d40",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
